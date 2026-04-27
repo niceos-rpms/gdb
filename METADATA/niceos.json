@@ -1,0 +1,129 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:gdb:gdb:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "expat-devel",
+      "ncurses-devel",
+      "python3-devel",
+      "python3-libs",
+      "texinfo",
+      "xz-devel",
+      "zlib-devel"
+    ],
+    "Conflicts": [
+      "gdb < 15.1-1"
+    ],
+    "Provides": [
+      "gdb-doc = 16.2-1",
+      "gdb-gdbserver = 16.2-1"
+    ],
+    "Requires": [
+      "expat",
+      "gdb-minimal = 16.2-1",
+      "ncurses",
+      "python3",
+      "xz-libs",
+      "zlib"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/gdb@16.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "8b1228474c7a38510a9790cfaf89d7331428a7f10fc6af7ea092f3c33c66ee86",
+  "metadata_format": 2,
+  "package_dir": "gdb",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/gdb.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "gdb-16.2.tar.xz",
+        "gost12": "cccdb77dbed8f5173196acd6673d73c632833ee7019870ba729d2703be3452c4",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "gdb-16.2.tar.xz",
+        "remote_url": "https://ftp.gnu.org/gnu/gdb/gdb-16.2.tar.xz",
+        "sha256": "4002cb7f23f45c37c790536a13a720942ce4be0402d929c9085e92f10d480119",
+        "size": 24426680,
+        "token": "https://ftp.gnu.org/gnu/gdb/gdb-16.2.tar.xz",
+        "wanted": "gdb-16.2.tar.xz"
+      },
+      {
+        "dst_name": "gdbinit",
+        "gost12": "7693addc66695af2e074865b1175aa16fab444a9ff2f012412f6fa31a49a87dc",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "gdbinit",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/gdb/gdbinit",
+        "sha256": "6af37311d128c3f3e10e940d1a9448fc0c5c85f7c9d364602248c1dfb7016343",
+        "size": 211,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/gdb/gdbinit",
+        "wanted": "gdbinit"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 2,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "16.2-1",
+    "gost12": "6d0e2f70efe0f8806cbcc3a7609a15436ca4f7cb6326a3cd2ff943f8a3a49786",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "gdb",
+    "preprocessed_sha256": "f93e16675b18c1ba20055ef9ac77c4fc6484412bdd9e8aab9115f6cdcdb9b101",
+    "release": "1",
+    "sha256": "6e8001f75b88fd5841c4455b29a9c279a50ce49963551ecbb09490f0f07b163e",
+    "summary": "GNU Debugger",
+    "url": "http://www.gnu.org/software/gdb",
+    "version": "16.2"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "ftp.gnu.org",
+      "raw.githubusercontent.com",
+      "www.gnu.org"
+    ]
+  }
+}

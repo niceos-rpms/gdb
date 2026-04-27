@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.gnu.org/software/gdb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "gdb",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gdb"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "16.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6e8001f75b88fd5841c4455b29a9c279a50ce49963551ecbb09490f0f07b163e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "8b1228474c7a38510a9790cfaf89d7331428a7f10fc6af7ea092f3c33c66ee86"
+        }
+      ],
+      "purl": "pkg:rpm/gdb@16.2-1",
+      "type": "library",
+      "version": "16.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4002cb7f23f45c37c790536a13a720942ce4be0402d929c9085e92f10d480119"
+        }
+      ],
+      "name": "gdb-16.2.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://ftp.gnu.org/gnu/gdb/gdb-16.2.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gdb-16.2.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6af37311d128c3f3e10e940d1a9448fc0c5c85f7c9d364602248c1dfb7016343"
+        }
+      ],
+      "name": "gdbinit",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/gdb/gdbinit"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gdbinit"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.gnu.org/software/gdb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "gdb",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gdb"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "16.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6e8001f75b88fd5841c4455b29a9c279a50ce49963551ecbb09490f0f07b163e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "8b1228474c7a38510a9790cfaf89d7331428a7f10fc6af7ea092f3c33c66ee86"
+        }
+      ],
+      "purl": "pkg:rpm/gdb@16.2-1",
+      "type": "library",
+      "version": "16.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

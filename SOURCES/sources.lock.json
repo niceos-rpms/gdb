@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 2,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "gdb-16.2.tar.xz",
+      "gost12": "cccdb77dbed8f5173196acd6673d73c632833ee7019870ba729d2703be3452c4",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "gdb-16.2.tar.xz",
+      "remote_url": "https://ftp.gnu.org/gnu/gdb/gdb-16.2.tar.xz",
+      "sha256": "4002cb7f23f45c37c790536a13a720942ce4be0402d929c9085e92f10d480119",
+      "size": 24426680,
+      "token": "https://ftp.gnu.org/gnu/gdb/gdb-16.2.tar.xz",
+      "wanted": "gdb-16.2.tar.xz"
+    },
+    {
+      "dst_name": "gdbinit",
+      "gost12": "7693addc66695af2e074865b1175aa16fab444a9ff2f012412f6fa31a49a87dc",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "gdbinit",
+      "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/gdb/gdbinit",
+      "sha256": "6af37311d128c3f3e10e940d1a9448fc0c5c85f7c9d364602248c1dfb7016343",
+      "size": 211,
+      "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/gdb/gdbinit",
+      "wanted": "gdbinit"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "gdb",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "16.2-1",
+    "name": "gdb",
+    "release": "1",
+    "version": "16.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "gdb.spec",
+    "gost12": "6d0e2f70efe0f8806cbcc3a7609a15436ca4f7cb6326a3cd2ff943f8a3a49786",
+    "preprocessed_sha256": "f93e16675b18c1ba20055ef9ac77c4fc6484412bdd9e8aab9115f6cdcdb9b101",
+    "sha256": "6e8001f75b88fd5841c4455b29a9c279a50ce49963551ecbb09490f0f07b163e"
+  }
+}
